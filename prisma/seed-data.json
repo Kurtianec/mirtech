@@ -1,0 +1,390 @@
+{
+  "products": [
+    {
+      "id": "cmov64acn0000q074q399yijn",
+      "name": "MacBook Pro 14\" M3 Pro",
+      "description": "Потужний ноутбук для професіоналів. Процесор M3 Pro забезпечує високу продуктивність для роботи з відео, 3D-моделюванням та розробкою. Ретина-дисплей з тонкими рамками, магнітна зарядка MagSafe та розширений набір портів.",
+      "price": 58000,
+      "condition": "Отличное",
+      "category": "MacBook Pro",
+      "processor": "M3 Pro",
+      "ram": "18GB",
+      "storage": "512GB SSD",
+      "year": "2023",
+      "imageUrl": "/uploads/macbook-pro.png",
+      "available": true,
+      "createdAt": "2026-05-07T07:31:55.367Z",
+      "updatedAt": "2026-05-07T20:11:57.905Z"
+    },
+    {
+      "id": "cmov64acq0001q074x7mzdzf6",
+      "name": "MacBook Air 13\" M2",
+      "description": "Ультратонкий та легкий ноутбук для щоденної роботи. Процесор M2 забезпечує відмінну продуктивність при мінімальному енергоспоживанні. Ідеальний для роботи, навчання та розваг.",
+      "price": 38000,
+      "condition": "Отличное",
+      "category": "MacBook Air",
+      "processor": "M2",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "year": "2022",
+      "imageUrl": "/uploads/macbook-air.png",
+      "available": true,
+      "createdAt": "2026-05-07T07:31:55.371Z",
+      "updatedAt": "2026-05-07T20:11:57.907Z"
+    },
+    {
+      "id": "cmov64acr0002q074pk1v05lx",
+      "name": "MacBook Pro 16\" M2 Max",
+      "description": "Флагманський ноутбук для найскладніших задач. M2 Max з 32GB пам'яті та 1TB накопичувачем — вибір професіоналів у сфері відеомонтажу, музичного продакшену та машинного навчання.",
+      "price": 89000,
+      "condition": "Хорошее",
+      "category": "MacBook Pro",
+      "processor": "M2 Max",
+      "ram": "32GB",
+      "storage": "1TB SSD",
+      "year": "2023",
+      "imageUrl": "/uploads/macbook-pro-16.png",
+      "available": true,
+      "createdAt": "2026-05-07T07:31:55.372Z",
+      "updatedAt": "2026-05-07T20:11:57.908Z"
+    },
+    {
+      "id": "cmov64acs0003q074pkdbdf62",
+      "name": "MacBook Air 15\" M3",
+      "description": "Великий та легкий ноутбук з процесором M3. 15-дюймовий дисплей ідеально підходить для роботи з документами, перегляду контенту та багатозадачності. Тонкий корпус та тривала батарея.",
+      "price": 52000,
+      "condition": "Отличное",
+      "category": "MacBook Air",
+      "processor": "M3",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "year": "2024",
+      "imageUrl": "/uploads/macbook-air-15.png",
+      "available": true,
+      "createdAt": "2026-05-07T07:31:55.373Z",
+      "updatedAt": "2026-05-07T20:11:57.909Z"
+    },
+    {
+      "id": "cmov64act0004q074q3zu1z7h",
+      "name": "MacBook Pro 13\" M1",
+      "description": "Надійний ноутбук з революційним процесором M1. Відмінне співвідношення ціни та продуктивності. Підходить для розробки, дизайну та щоденних задач.",
+      "price": 34000,
+      "condition": "Хорошее",
+      "category": "MacBook Pro",
+      "processor": "M1",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "year": "2021",
+      "imageUrl": "/uploads/macbook-pro.png",
+      "available": true,
+      "createdAt": "2026-05-07T07:31:55.373Z",
+      "updatedAt": "2026-05-07T20:11:57.910Z"
+    },
+    {
+      "id": "cmov64acu0005q07411y88g89",
+      "name": "MacBook Air 13\" 2017",
+      "description": "Найбільш доступний MacBook. Легкий, компактний та продуктивний — ідеальний вибір для студентів та тих, хто шукає надійний ноутбук за розумну ціну. Мають подряпини та м`ятини, не впливають на роботу. Аккумулятор 354 циклу",
+      "price": 4350,
+      "condition": "Среднее",
+      "category": "MacBook Air",
+      "processor": "i5",
+      "ram": "8GB",
+      "storage": "128GB SSD",
+      "year": "2017",
+      "imageUrl": "/uploads/macbook-air.png",
+      "available": true,
+      "createdAt": "2026-05-07T07:31:55.374Z",
+      "updatedAt": "2026-05-08T15:05:48.721Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cmowpy5rt0000rz3gt5q17yvf",
+      "name": "MacBook Air",
+      "sortOrder": 0,
+      "createdAt": "2026-05-08T09:34:47.993Z"
+    },
+    {
+      "id": "cmowpy5rw0001rz3ghr7k4asq",
+      "name": "MacBook Pro",
+      "sortOrder": 1,
+      "createdAt": "2026-05-08T09:34:47.996Z"
+    },
+    {
+      "id": "cmowpy5rx0002rz3gk7aj9rzh",
+      "name": "Інші ноутбуки",
+      "sortOrder": 2,
+      "createdAt": "2026-05-08T09:34:47.997Z"
+    }
+  ],
+  "promoCodes": [
+    {
+      "id": "cmoxca2w60001p3t43vy593zw",
+      "code": "WELCOME10",
+      "discountPercent": 10,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 100,
+      "expiresAt": null,
+      "createdAt": "2026-05-08T19:59:55.686Z"
+    },
+    {
+      "id": "cmoxcvm20000cp3a1055d9711",
+      "code": "PIGEONUU1M",
+      "discountPercent": 10,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 1,
+      "expiresAt": null,
+      "createdAt": "2026-05-08T20:16:40.296Z"
+    },
+    {
+      "id": "cmoxyrgrx0000qbfb40nb9qlh",
+      "code": "PIGEONZZ6C",
+      "discountPercent": 10,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 1,
+      "expiresAt": null,
+      "createdAt": "2026-05-09T06:29:18.381Z"
+    },
+    {
+      "id": "cmoxyrukn0002qbfbn0xdip06",
+      "code": "PIGEONNQ9P",
+      "discountPercent": 10,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 1,
+      "expiresAt": null,
+      "createdAt": "2026-05-09T06:29:36.264Z"
+    },
+    {
+      "id": "cmoxz980u0004qbfb0sb7lzjx",
+      "code": "PIGEONMNUX",
+      "discountPercent": 10,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 1,
+      "expiresAt": null,
+      "createdAt": "2026-05-09T06:43:06.846Z"
+    },
+    {
+      "id": "cmoy2487m0001qbyml3a2pd5p",
+      "code": "PIGEON3F48",
+      "discountPercent": 10,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 1,
+      "expiresAt": null,
+      "createdAt": "2026-05-09T08:03:12.659Z"
+    },
+    {
+      "id": "cmp76ivhn0001m1gb3jr0m6vm",
+      "code": "LOVEWDJ9",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-05-15T17:16:30.059Z"
+    },
+    {
+      "id": "cmp76tu830001m10bbi1da7ix",
+      "code": "LOVEZ401",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-05-15T17:25:01.636Z"
+    },
+    {
+      "id": "cmp770ox90001m159qxc6de8y",
+      "code": "LOVEF26A",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-05-15T17:30:21.358Z"
+    },
+    {
+      "id": "cmpxpe48u0001qjxouga1u6rm",
+      "code": "LOVECWB9",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-06-03T06:46:41.407Z"
+    },
+    {
+      "id": "cmpxpoe4y0003qjxotq432kw7",
+      "code": "LOVE1T34",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-06-03T06:54:40.786Z"
+    },
+    {
+      "id": "cmpxpy7a70005qjxoyja2qany",
+      "code": "LOVECAXE",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-06-03T07:02:18.463Z"
+    },
+    {
+      "id": "cmpxqah5b0007qjxopmlb37uw",
+      "code": "LOVE33IL",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-06-03T07:11:51.120Z"
+    },
+    {
+      "id": "cmy2y9pj20002orca2f10tdy8",
+      "code": "LOVEPXIB",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-12-25T12:11:41.822Z"
+    },
+    {
+      "id": "cmy2y9py60003orca1sfodrzw",
+      "code": "LOVEG9KW",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-12-25T12:11:42.366Z"
+    },
+    {
+      "id": "cmy2yasdy0006orcal3ra42n6",
+      "code": "LOVEG7E2",
+      "discountPercent": 20,
+      "active": true,
+      "usedCount": 0,
+      "maxUses": 50,
+      "expiresAt": null,
+      "createdAt": "2026-12-25T12:12:32.182Z"
+    }
+  ],
+  "siteSettings": [
+    {
+      "id": "cmoxcv02b0000p3a1mqoo28uz",
+      "key": "siteName",
+      "value": "MirTech",
+      "updatedAt": "2026-05-09T07:58:21.619Z"
+    },
+    {
+      "id": "cmoxcv02d0001p3a11wk6cj3j",
+      "key": "siteDescription",
+      "value": "Магазин вживаної техніки преміум класу в Україні",
+      "updatedAt": "2026-05-08T20:29:11.950Z"
+    },
+    {
+      "id": "cmoxcv02d0002p3a1d391uueg",
+      "key": "contactPhone",
+      "value": "+380777007715",
+      "updatedAt": "2026-05-08T20:29:11.950Z"
+    },
+    {
+      "id": "cmoxcv02e0003p3a1yovn81xb",
+      "key": "contactEmail",
+      "value": "support.mirtech@gmail.com",
+      "updatedAt": "2026-05-08T20:29:11.951Z"
+    },
+    {
+      "id": "cmoxcv02f0004p3a11uuyl1dl",
+      "key": "telegramUrl",
+      "value": "https://t.me/mirtechh",
+      "updatedAt": "2026-05-08T20:29:11.952Z"
+    },
+    {
+      "id": "cmoxcv02g0005p3a1mnpychha",
+      "key": "instagramUrl",
+      "value": "https://instagram.com/mirtechh",
+      "updatedAt": "2026-05-08T20:29:11.952Z"
+    },
+    {
+      "id": "cmoxcv02g0006p3a1h4wvt95y",
+      "key": "address",
+      "value": "Україна, Київ",
+      "updatedAt": "2026-05-08T20:29:11.953Z"
+    },
+    {
+      "id": "cmoxcv02h0007p3a1vcbp4h6x",
+      "key": "workingHours",
+      "value": "Пн-Сб: 10:00 - 19:00",
+      "updatedAt": "2026-05-08T20:29:11.953Z"
+    },
+    {
+      "id": "cmoxcv02i0008p3a1ooq493gt",
+      "key": "pigeonEnabled",
+      "value": "true",
+      "updatedAt": "2026-05-09T07:57:48.646Z"
+    },
+    {
+      "id": "cmoxcv02j0009p3a1u02ppyah",
+      "key": "pigeonProbability",
+      "value": "100",
+      "updatedAt": "2026-05-09T07:58:21.620Z"
+    },
+    {
+      "id": "cmoxcv02k000ap3a1ca6qz7yq",
+      "key": "pigeonPromoCode",
+      "value": "",
+      "updatedAt": "2026-05-09T06:19:48.612Z"
+    },
+    {
+      "id": "cmp12504t0000ma3rnumubetv",
+      "key": "birthdayDate",
+      "value": "05-11",
+      "updatedAt": "2026-05-11T10:27:07.373Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "cmoxzjfld0007qbfbgpnt985o",
+      "name": "Андрей",
+      "text": "Все круто",
+      "rating": 5,
+      "approved": true,
+      "createdAt": "2026-05-09T06:51:03.217Z"
+    },
+    {
+      "id": "cmoxzju060008qbfbn32uo0wq",
+      "name": "Влада",
+      "text": "Норма",
+      "rating": 4,
+      "approved": true,
+      "createdAt": "2026-05-09T06:51:21.895Z"
+    },
+    {
+      "id": "cmoxzk5v20009qbfbq0pp2cms",
+      "name": "Контр",
+      "text": "Отличный сайт",
+      "rating": 5,
+      "approved": true,
+      "createdAt": "2026-05-09T06:51:37.262Z"
+    },
+    {
+      "id": "cmoxzkj8a000aqbfb8xcs6n6c",
+      "name": "Леша",
+      "text": "Нужно больше скидок",
+      "rating": 3,
+      "approved": true,
+      "createdAt": "2026-05-09T06:51:54.586Z"
+    }
+  ]
+}
